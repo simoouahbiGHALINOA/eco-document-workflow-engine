@@ -60,13 +60,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🌿 🧭 🔁 ⚙️ 🧰 🥦 🐬 Document Workflow Engine
+## 🌿 Document Workflow Engine
 
-**About:** Go state machine for document review lifecycle transitions
+**About 🧭:** Go state machine for document 🔁 review lifecycle transitions | ECO-SYS
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-document-workflow-engine/](https://simoouahbighalinoa.github.io/eco-document-workflow-engine/)
+⚙️ **Website:** [https://simoouahbighalinoa.github.io/eco-document-workflow-engine/](https://simoouahbighalinoa.github.io/eco-document-workflow-engine/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🥦
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🐬 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
