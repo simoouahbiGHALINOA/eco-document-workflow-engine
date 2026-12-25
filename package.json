@@ -1,5 +1,5 @@
 {
-  "name": "eco-document-workflow-engine",
+  "name": "@eco/document-workflow-engine",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
